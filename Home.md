@@ -11,8 +11,11 @@ Another hardware problem we found came very late into development, as it only be
 # Software
 ### First steps
 ### Digital follow line
-### Serial communications
 ### FreeRTOS
+The use of FreeRTOS was quite straight forward to us because it allowed the creation of different tasks independently, and a better control over the priorities of them.
+
+But we found a really annoying issue. We wanted to have the json messages sent to the serial, but whenever we tried to do the ping, the program didn't want to work properly, so we ended shifting them, but the biggest one was that the leds crashed the system every time we used them. The problem: an idle task that we were using; so in the end we removed that task and it worked flawlessly.
+### Serial communications
 ### ESP-32 and messaging
 # FSM Implementation
 //How the state machine works, the shift to analog read, and the videos//
