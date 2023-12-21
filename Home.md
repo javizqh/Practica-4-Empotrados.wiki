@@ -1,1 +1,27 @@
-Welcome to the Practica-4-Empotrados wiki!
+This is the repository and blog for group 3 "Forocoches" 
+
+# Hardware
+The robot we were given came pre-built, but that doesn't mean we had no problems with the hardware.
+### Ultrasonic sensor
+The sensor in the kit was broken and always returned a distance of 0cm, we found this when testing our first draft for the follow line, as the car would stop the moment we turned it on. To fix this we simply replaced the sensor with another sensor from a different kit after getting the OK from the teacher.
+### Motor discrepancies
+Another hardware problem we found came very late into development, as it only became obvious when working with a PID. The left side motors were slightly underpowered, and when changing the speed values of the motors by the same amount in both sides of the robot, it would always turn slightly left. To fix this we had to tweak values in code, as we didn't have a replacement.
+### Slight changes to the build
+//Nuts and bolts, turning around the ESP
+# Software
+### First steps
+### Digital follow line
+### Serial communications
+### FreeRTOS
+### ESP-32 and messaging
+# FSM Implementation
+//How the state machine works, the shift to analog read, and the videos//
+# PID Implementation
+### PID Motivations
+### PID Advantages/Disadvantages
+### Reason for not using in exam
+# After exam thoughts
+//Battery power//
+//Oscillation at beginning//
+//Ultrasound sensor errors//
+//Posible upgrades//
