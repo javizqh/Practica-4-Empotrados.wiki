@@ -23,6 +23,7 @@ Another hardware problem we found came very late into development, as it only be
 # After exam thoughts
 ## Battery Level
 In the second attempt in the exam, we decided to try and charge the battery as much as we could in the time we had left. After doing this we managed to reduce the time by 0.6 seconds, so if we had known sooner we could have charged the car to full before the exam had started.
-//Oscillation at beginning//
+## Oscillation at beginning
+As we used the FSM implementation, we found that if the robot was not completely align with the line at the beggining it would start to oscilate, causing the time to go up to 1 second.
 //Ultrasound sensor errors//
 //Posible upgrades//
