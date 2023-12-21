@@ -19,11 +19,19 @@ But we found a really annoying issue. We wanted to have the json messages sent t
 As explained above, that was game changing when it came to how we handle the serial communications. We started wanting to send the entirety of the message to the ESP, but in the end we only send a simplified one.
 
 The structure of the messages we send is as follows:
-- ID(OPTIONALVALUE)}
+- ID(OPTIONAL_VALUE)}
 
 The parenthesis are not sent, they are only here to represent the field that is not always sent, because the majority of the messages do not have that field.
 
 ### ESP-32 and messaging
+This part is heavily connected with the one above, because its most important purpose is convert from the simplified messages to the full json ones.
+
+The other important parts are the connection to the WiFi and to MQTT to be able to publish the json messages, and also it sends the start signal to the car when everything is connected.
+
+To know which message to send, we use the loop function to get the data out of the serial connection and find the message type corresponding to the first character in the message, the ID. Then depending if the message has extra value we set it to the correct format and then we publish the messages to MQTT.
+
+The ping is also taken care by the ESP, because that allows to not oversaturate the serial connection. 
+
 # FSM Implementation
 //How the state machine works, the shift to analog read, and the videos//
 # PID Implementation
