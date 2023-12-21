@@ -46,7 +46,15 @@ The other important parts are the connection to the WiFi and to MQTT to be able 
 
 To know which message to send, we use the loop function to get the data out of the serial connection and find the message type corresponding to the first character in the message, the ID. Then depending if the message has extra value we set it to the correct format and then we publish the messages to MQTT.
 
-The ping is also taken care by the ESP, because that allows to not oversaturate the serial connection. 
+The ping is also taken care by the ESP, because that allows to not oversaturate the serial connection.
+
+Also an important remark, is that you need to put your information in the private.h file in order to be able to connect to the Eduroam Wifi.
+
+```c
+#define EAP_IDENTITY ""    // Use your URJC email
+#define EAP_PASSWORD ""    // User your URJC password
+#define EAP_USERNAME ""    // Use your URJC email
+```
 
 # FSM Implementation
 //How the state machine works, the shift to analog read, and the videos//
