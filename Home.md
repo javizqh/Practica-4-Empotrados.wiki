@@ -16,6 +16,13 @@ The use of FreeRTOS was quite straight forward to us because it allowed the crea
 
 But we found a really annoying issue. We wanted to have the json messages sent to the serial, but whenever we tried to do the ping, the program didn't want to work properly, so we ended shifting them, but the biggest one was that the leds crashed the system every time we used them. The problem: an idle task that we were using; so in the end we removed that task and it worked flawlessly.
 ### Serial communications
+As explained above, that was game changing when it came to how we handle the serial communications. We started wanting to send the entirety of the message to the ESP, but in the end we only send a simplified one.
+
+The structure of the messages we send is as follows:
+- ID(OPTIONALVALUE)}
+
+The parenthesis are not sent, they are only here to represent the field that is not always sent, because the majority of the messages do not have that field.
+
 ### ESP-32 and messaging
 # FSM Implementation
 //How the state machine works, the shift to analog read, and the videos//
