@@ -10,6 +10,18 @@ Another hardware problem we found came very late into development, as it only be
 //Nuts and bolts, turning around the ESP
 # Software
 ### First steps
+The first thing we did was to divide the parts of the project into tasks so we could use FreeRTOS. We wanted to do 4 tasks at the beginning:
+
+- Task: motors; Priority: HIGH;
+- Task: ultrasound; Priority: LOW;
+- Task: infrared; Priority: MEDIUM;
+- Task: idle; Priority: None;
+
+The number of tasks in the end was not the same as at the beginning, but the structure did survive.
+
+Then we divided them so we could work in them in parallel so we could have the car running in the first day of tests, and we did achieved it.
+
+The only thing we had more doubts was the communication, as it would became the thing we changed the most during the development of this project.
 ### Digital follow line
 ### FreeRTOS
 The use of FreeRTOS was quite straight forward to us because it allowed the creation of different tasks independently, and a better control over the priorities of them.
@@ -42,7 +54,7 @@ The ping is also taken care by the ESP, because that allows to not oversaturate 
 ## Battery Level
 In the second attempt in the exam, we decided to try and charge the battery as much as we could in the time we had left. After doing this we managed to reduce the time by 0.6 seconds, so if we had known sooner we could have charged the car to full before the exam had started.
 ## Oscillation at beginning
-As we used the FSM implementation, we found that if the robot was not completely align with the line at the beggining it would start to oscilate, causing the time to go up to 1 second.
+As we used the FSM implementation, we found that if the robot was not completely align with the line at the beginning it would start to oscilate, causing the time to go up to 1 second.
 ## Ultrasound sensor errors
 More than an error, this was a discrepancy between the distance when an object was found, and subsequently the message saying that the object was detected and the real distance when the car stops. This could be solved by changing the way we handle the object detected message, but we would have to change all of our messaging system just for that, so as we didn't have time we decided to not to.
 ## Posible upgrades
