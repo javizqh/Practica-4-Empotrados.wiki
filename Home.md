@@ -21,7 +21,8 @@ Another hardware problem we found came very late into development, as it only be
 ### PID Advantages/Disadvantages
 ### Reason for not using in exam
 # After exam thoughts
-//Battery power//
+## Battery Level
+In the second attempt in the exam, we decided to try and charge the battery as much as we could in the time we had left. After doing this we managed to reduce the time by 0.6 seconds, so if we had known sooner we could have charged the car to full before the exam had started.
 //Oscillation at beginning//
 //Ultrasound sensor errors//
 //Posible upgrades//
