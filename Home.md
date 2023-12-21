@@ -24,7 +24,11 @@ Then we divided them so we could work in them in parallel so we could have the c
 The only thing we had more doubts was the communication, as it would became the thing we changed the most during the development of this project.
 ### Digital follow line
 ### FreeRTOS
-The use of FreeRTOS was quite straight forward to us because it allowed the creation of different tasks independently, and a better control over the priorities of them.
+The use of FreeRTOS was quite straight forward to us because it allowed the creation of different tasks independently, and a better control over the priorities of them. In the end this were the tasks we used:
+
+- Task: motors; Priority: 3; Period: 20;
+- Task: ultrasound; Priority: 1; Period: 150;
+- Task: infrared; Priority: 2; Period: 20;
 
 But we found a really annoying issue. We wanted to have the json messages sent to the serial, but whenever we tried to do the ping, the program didn't want to work properly, so we ended shifting them, but the biggest one was that the leds crashed the system every time we used them. The problem: an idle task that we were using; so in the end we removed that task and it worked flawlessly.
 ### Serial communications
