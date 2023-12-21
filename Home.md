@@ -25,5 +25,7 @@ Another hardware problem we found came very late into development, as it only be
 In the second attempt in the exam, we decided to try and charge the battery as much as we could in the time we had left. After doing this we managed to reduce the time by 0.6 seconds, so if we had known sooner we could have charged the car to full before the exam had started.
 ## Oscillation at beginning
 As we used the FSM implementation, we found that if the robot was not completely align with the line at the beggining it would start to oscilate, causing the time to go up to 1 second.
-//Ultrasound sensor errors//
-//Posible upgrades//
+## Ultrasound sensor errors
+More than an error, this was a discrepancy between the distance when an object was found, and subsequently the message saying that the object was detected and the real distance when the car stops. This could be solved by changing the way we handle the object detected message, but we would have to change all of our messaging system just for that, so as we didn't have time we decided to not to.
+## Posible upgrades
+As mentioned in the topic above, that could be a possible upgrade, but the most significant one would be to fine tune a PID so it doesn't need to rely on the FSM implementation an achieve better results.
