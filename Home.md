@@ -73,7 +73,8 @@ In preparation for the exam we made some heavy modifications to our first follow
 
 4. Lastly we **redid the recovery algorithm**. The follow up algorithm assumed that the car would not stray too far off from the line before notifying the board, and that turning was the only time where you could get lost. If the center sensor was not detecting the tape, **the car should continue turning** in the direction it was, **but sharpen it’s turning radius**. This was faster as it did not stop and lose momentum, but it also didn't skip parts of the track.
 ### Exam performance
-//Add youtube videos
+[![Watch the video](https://img.youtube.com/vi/xTZDARR8u6A/hqdefault.jpg)](https://www.youtube.com/embed/xTZDARR8u6A)
+
 # PID Implementation
 ### PID Motivations
 While the FSM was working as intended, it didn’t take full advantage of the possibilities of the IR sensor. So we decided to work on a PID to dynamically adjust the speed of the motors and make the movement more fluid when compared to a FSM.
@@ -107,7 +108,8 @@ After testing both models, the FSM was the fastest while remaining consistently 
 
 ### PID Testing
 Here you can see the PID working in action, see how the corrections are softer and maintains almost constant contact with the line.
- //Add youtube video
+
+[![Watch the video](https://img.youtube.com/vi/HuFe0mCAUps/hqdefault.jpg)](https://www.youtube.com/embed/HuFe0mCAUps)
 
 # After exam thoughts
 ## Battery Level
