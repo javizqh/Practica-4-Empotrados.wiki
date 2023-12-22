@@ -62,10 +62,10 @@ Also an important remark, is that you need to put your information in the privat
 # FSM Implementation
 ### Changes
 In preparation for the exam we made some heavy modifications to our first follow-line program.
-The most noticeable one was using freeRTOS and dividing each sensor and motor into its own task, this allowed more fine control over responsiveness.
-We then switched the IR input from digital to analog, and found what was the most precise cutoff value to distinguish the tape from the exam floor, as the digital readings sometimes confused the exam floor’s patterns with a valid target.
-We discarded the “If” structure and implemented an FSM with multiple states (forward, light turn, sharp turn, stop) this compartmentalization was key to allowing us quick changes in the code while testing for speed.
-Lastly we redid the recovery algorithm. The follow up algorithm assumed that the car would not stray too far off from the line before notifying the board, and that turning was the only time where you could get lost. If the center sensor was not detecting the tape, the car should continue turning in the direction it was, but sharpen it’s turning radius. This was faster as it did not stop and lose momentum, but it also didn't skip parts of the track.
+1. The most noticeable one was **using freeRTOS** and dividing each sensor and motor into its own task, this allowed more fine control over responsiveness.
+2. We then **switched the IR input from digital to analog**, and found what was the most precise cutoff value to distinguish the tape from the exam floor, as the digital readings sometimes confused the exam floor’s patterns with a valid target.
+3. We **discarded the “If” structure and implemented an FSM** with multiple states (forward, light turn, sharp turn, stop) this compartmentalization was key to allowing us quick changes in the code while testing for speed.
+4. Lastly we **redid the recovery algorithm**. The follow up algorithm assumed that the car would not stray too far off from the line before notifying the board, and that turning was the only time where you could get lost. If the center sensor was not detecting the tape, **the car should continue turning** in the direction it was, **but sharpen it’s turning radius**. This was faster as it did not stop and lose momentum, but it also didn't skip parts of the track.
 ### Exam performance
 //Add youtube videos
 # PID Implementation
