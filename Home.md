@@ -59,9 +59,7 @@ Also an important remark, is that you need to put your information in the privat
 #define EAP_USERNAME ""	// Use your URJC email
 ```
 
-Here we can see the ESP in action
-
-<video src="media/MensajesMqtt_trimmed.mp4" controls title="Mensajes"></video>
+Here we can see the ESP in action:
 
 # FSM Implementation
 ### Changes
