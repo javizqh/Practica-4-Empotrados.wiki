@@ -60,7 +60,8 @@ Also an important remark, is that you need to put your information in the privat
 ```
 
 Here we can see the ESP in action:
-[![Watch the video](https://img.youtube.com/vi/qneZFGVfuvo /hqdefault.jpg)](https://www.youtube.com/embed/qneZFGVfuvo )
+
+[![Watch the video](https://img.youtube.com/vi/qneZFGVfuvo/hqdefault.jpg)](https://www.youtube.com/embed/qneZFGVfuvo)
 
 # FSM Implementation
 ### Changes
